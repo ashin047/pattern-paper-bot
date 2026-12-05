@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="system-ui,Segoe UI,Microsoft JhengHei,sans-serif" font-size="11">
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="10" y="18" font-size="13" font-weight="600" fill="#111111">DOT · M頭｜四段 · 做空 · 持倉中</text>
+<line x1="10" x2="632" y1="306.0" y2="306.0" stroke="#e6e6e6"/>
+<text x="13" y="303.0" fill="#6b6b6b" font-size="10">0.2254</text>
+<line x1="10" x2="632" y1="238.0" y2="238.0" stroke="#e6e6e6"/>
+<text x="13" y="235.0" fill="#6b6b6b" font-size="10">0.3495</text>
+<line x1="10" x2="632" y1="170.0" y2="170.0" stroke="#e6e6e6"/>
+<text x="13" y="167.0" fill="#6b6b6b" font-size="10">0.4735</text>
+<line x1="10" x2="632" y1="102.0" y2="102.0" stroke="#e6e6e6"/>
+<text x="13" y="99.0" fill="#6b6b6b" font-size="10">0.5975</text>
+<line x1="10" x2="632" y1="34.0" y2="34.0" stroke="#e6e6e6"/>
+<text x="13" y="31.0" fill="#6b6b6b" font-size="10">0.7216</text>
+<rect x="605.5" y="34" width="26.5" height="272" fill="#2a78d6" opacity="0.09"/>
+<path d="M29.9 50.8V56.2M56.3 61.2V67.2M69.6 62.3V66.7M149.0 77.6V82.6M201.9 76.5V85.3M215.1 73.8V79.8M241.6 79.8V86.4M254.8 79.3V84.2M268.1 74.9V81.5M307.8 64.5V82.6M321.0 55.7V71.0M347.5 58.4V63.4M360.7 56.2V64.5M400.4 62.8V66.7M426.9 60.1V67.8M440.1 58.4V66.1M453.3 61.2V66.7M479.8 63.4V69.4M519.5 66.7V110.0M546.0 60.1V86.9" stroke="#1a9c6f" fill="none"/><path d="M16.6 48.6V55.1M43.1 53.0V72.7M82.8 62.8V68.3M96.0 65.6V74.3M109.3 69.4V74.9M122.5 72.7V78.7M135.7 78.2V82.6M162.2 77.6V81.5M175.4 78.2V82.0M188.7 81.5V89.1M228.4 77.1V93.0M281.3 76.0V83.1M294.5 73.2V82.0M334.2 56.2V62.8M373.9 54.6V60.6M387.2 57.3V66.1M413.6 60.6V66.7M466.6 59.0V70.5M493.0 63.9V83.7M506.3 73.8V100.1M532.7 66.1V85.3M559.2 77.1V88.0M572.4 86.4V102.8M585.7 96.8V106.1M598.9 94.6V110.0M612.1 102.8V120.9M625.4 111.1V175.8" stroke="#d9453f" fill="none"/>
+<path d="M25.7 53.5h8.2v1.0h-8.2zM52.2 63.4h8.2v2.2h-8.2zM65.5 62.3h8.2v1.1h-8.2zM144.9 77.6h8.2v3.3h-8.2zM197.8 78.7h8.2v6.0h-8.2zM211.0 77.6h8.2v1.6h-8.2zM237.5 82.0h8.2v1.6h-8.2zM250.7 80.4h8.2v1.6h-8.2zM264.0 78.2h8.2v2.2h-8.2zM303.7 67.2h8.2v14.3h-8.2zM316.9 57.3h8.2v9.9h-8.2zM343.4 59.0h8.2v1.6h-8.2zM356.6 57.3h8.2v1.6h-8.2zM396.3 63.4h8.2v1.0h-8.2zM422.8 63.9h8.2v1.0h-8.2zM436.0 63.9h8.2v1.0h-8.2zM449.2 62.3h8.2v1.6h-8.2zM475.7 66.1h8.2v2.2h-8.2zM515.4 68.3h8.2v29.1h-8.2zM541.9 78.7h8.2v6.0h-8.2z" stroke="#1a9c6f" fill="#ffffff"/><path d="M12.5 52.4h8.2v1.1h-8.2zM39.0 53.5h8.2v11.5h-8.2zM78.7 62.8h8.2v3.8h-8.2zM91.9 66.7h8.2v3.8h-8.2zM105.2 70.5h8.2v3.3h-8.2zM118.4 73.8h8.2v4.4h-8.2zM131.6 78.7h8.2v2.2h-8.2zM158.1 77.6h8.2v1.6h-8.2zM171.3 79.3h8.2v2.7h-8.2zM184.6 82.0h8.2v2.7h-8.2zM224.3 77.6h8.2v5.5h-8.2zM277.2 77.6h8.2v1.6h-8.2zM290.4 79.8h8.2v1.6h-8.2zM330.1 56.8h8.2v3.8h-8.2zM369.8 57.3h8.2v1.0h-8.2zM383.1 58.4h8.2v4.9h-8.2zM409.5 63.9h8.2v1.1h-8.2zM462.5 62.3h8.2v6.0h-8.2zM488.9 65.6h8.2v13.7h-8.2zM502.2 79.3h8.2v18.1h-8.2zM528.6 68.3h8.2v16.4h-8.2zM555.1 78.7h8.2v8.2h-8.2zM568.3 86.9h8.2v13.2h-8.2zM581.6 99.6h8.2v3.8h-8.2zM594.8 103.9h8.2v4.4h-8.2zM608.0 108.3h8.2v5.5h-8.2zM621.3 113.8h8.2v37.3h-8.2z" stroke="#d9453f" fill="#d9453f"/>
+<line x1="605.5" x2="632" y1="54.6" y2="54.6" stroke="#6b6b6b" stroke-width="1.5" stroke-dasharray="2 4"/>
+<text x="638" y="58.6" fill="#111111">原止損 0.684</text>
+<line x1="605.5" x2="632" y1="113.8" y2="113.8" stroke="#111111" stroke-width="1.5"/>
+<text x="638" y="117.8" fill="#111111">進場 0.576</text>
+<line x1="605.5" x2="632" y1="123.1" y2="123.1" stroke="#d9453f" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="638" y="130.8" fill="#111111">目前止損 0.5591</text>
+<line x1="605.5" x2="632" y1="173.0" y2="173.0" stroke="#1a9c6f" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="638" y="177.0" fill="#111111">停利1 0.468</text>
+<line x1="605.5" x2="632" y1="232.2" y2="232.2" stroke="#1a9c6f" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="638" y="236.2" fill="#111111">停利2 0.36</text>
+<line x1="605.5" x2="632" y1="291.4" y2="291.4" stroke="#1a9c6f" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="638" y="295.4" fill="#111111">停利3 0.252</text>
+<path d="M612.1 97.8l6 -11h-12z" fill="#111111" stroke="#ffffff"/>
+<text x="16.6" y="323" fill="#6b6b6b" text-anchor="start">11-27 12:00</text>
+<text x="135.7" y="323" fill="#6b6b6b" text-anchor="middle">11-29 00:00</text>
+<text x="254.8" y="323" fill="#6b6b6b" text-anchor="middle">11-30 12:00</text>
+<text x="373.9" y="323" fill="#6b6b6b" text-anchor="middle">12-02 00:00</text>
+<text x="493.0" y="323" fill="#6b6b6b" text-anchor="middle">12-03 12:00</text>
+<text x="638" y="323" fill="#6b6b6b">4H K 棒 · 台北時間</text>
+</svg>
